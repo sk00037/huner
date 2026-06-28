@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hunar - Premium Handcrafted E-commerce Store">
+    <title>Hunar - Handcrafted Excellence</title>
+    <link rel="stylesheet" href="styles.css?v=2.3">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <!-- Announcement Bar -->
+        <div class="announcement-bar">
+            <button class="announcement-btn prev-announcement" aria-label="Previous Announcement">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+            </button>
+            <div class="announcement-container">
+                <div class="announcement active">FREE SHIPPING ON ORDERS ABOVE ₹999</div>
+                <div class="announcement">CUSTOM CRAFTING AVAILABLE - CONTACT US</div>
+                <div class="announcement">MID-SEASON SALE: UP TO 30% OFF - USE CODE HUNAR30</div>
+            </div>
+            <button class="announcement-btn next-announcement" aria-label="Next Announcement">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+            </button>
+        </div>
+        
+        <!-- Main Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <!-- Left Section - Menu + Links -->
+                <div class="nav-left">
+                    <button class="hamburger" id="hamburger" aria-label="Menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-links desktop-only">
+                        <li><a href="#home">HOME</a></li>
+                        <li><a href="#new-arrivals">NEW ARRIVALS</a></li>
+                        <li><a href="#collections">COLLECTIONS</a></li>
+                        <li><a href="#bestsellers">BESTSELLERS</a></li>
+                        <li><a href="#basics">BASICS</a></li>
+                        <li><a href="#sale" class="sale">SALE</a></li>
+                        <li><a href="#exhibitions">EXHIBITIONS</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Center Section - Logo -->
+                <div class="nav-center">
+                    <a href="#" class="logo-container">
+                        <img src="logo/logo.png" alt="Hunar Logo" class="logo-img">
+                    </a>
+                </div>
+                
+                <!-- Right Section - Icons -->
+                <div class="nav-right">
+                    <!-- Currency Selector -->
+                    <div class="currency-selector desktop-only">
+                        <button class="currency-btn" aria-label="Currency Selector">
+                            <span class="currency-symbol">₹</span>
+                            <span class="currency-code">INR</span>
+                        </button>
+                    </div>
+                    <!-- Icons Group -->
+                    <div class="nav-icons-group">
+                        <button class="icon-btn search-btn" aria-label="Search">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <path d="m21 21-4.35-4.35"></path>
+                            </svg>
+                        </button>
+                        <!-- Wishlist Button -->
+                        <button class="icon-btn wishlist-header-btn desktop-only" aria-label="Wishlist">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                        <!-- Account Button -->
+                        <button class="icon-btn account-btn desktop-only" aria-label="Account">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                        </button>
+                        <button class="icon-btn cart-btn" aria-label="Cart">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                                <line x1="3" y1="6" x2="21" y2="6"></line>
+                                <path d="M16 10a4 4 0 0 1-8 0"></path>
+                            </svg>
+                            <span class="cart-count">0</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-header">
+                <a href="#" class="mobile-menu-logo-container">
+                    <img src="logo/logo.png" alt="Hunar Logo" class="mobile-menu-logo">
+                </a>
+                <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close Menu">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <div class="mobile-menu-content">
+                <ul class="mobile-nav-links">
+                    <li><a href="#home">HOME</a></li>
+                    <li><a href="#new-arrivals">NEW ARRIVALS</a></li>
+                    <li><a href="#collections">COLLECTIONS</a></li>
+                    <li><a href="#bestsellers">BESTSELLERS</a></li>
+                    <li><a href="#basics">BASICS</a></li>
+                    <li><a href="#sale" class="sale">SALE</a></li>
+                    <li><a href="#exhibitions">EXHIBITIONS</a></li>
+                    <li class="separator"></li>
+                    <li><a href="#wishlist">MY WISHLIST</a></li>
+                    <li><a href="#account">MY ACCOUNT</a></li>
+                </ul>
+            </div>
+            <div class="mobile-menu-footer">
+                <p class="mobile-menu-tagline">CRAFTING EXCELLENCE, EMPOWERING ARTISANS</p>
+            </div>
+        </div>
+        <div class="mobile-menu-overlay" id="mobileMenuOverlay"></div>
+    </header>
+
+    <!-- Hero Slider Section -->
+    <section class="hero-slider" id="home">
+        <div class="slider-container">
+            <!-- Slide 1 -->
+            <div class="slide active">
+                <div class="slide-content" style="background-image: url('hero section images/image1.png');">
+                    <div class="slide-overlay"></div>
+                    <div class="hero-logo-overlay">
+                        <img src="logo/logo.png" alt="Hunar Watermark" class="hero-logo-img">
+                    </div>
+                    <div class="hero-cta">
+                        <a href="#shop" class="shop-now-btn">
+                            SHOP NOW
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slide 2 -->
+            <div class="slide">
+                <div class="slide-content" style="background-image: url('hero section images/image2.png');">
+                    <div class="slide-overlay"></div>
+                    <div class="hero-logo-overlay">
+                        <img src="logo/logo.png" alt="Hunar Watermark" class="hero-logo-img">
+                    </div>
+                    <div class="hero-cta">
+                        <a href="#shop" class="shop-now-btn">
+                            SHOP NOW
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slide 3 -->
+            <div class="slide">
+                <div class="slide-content" style="background-image: url('hero section images/image3.png');">
+                    <div class="slide-overlay"></div>
+                    <div class="hero-logo-overlay">
+                        <img src="logo/logo.png" alt="Hunar Watermark" class="hero-logo-img">
+                    </div>
+                    <div class="hero-cta">
+                        <a href="#shop" class="shop-now-btn">
+                            SHOP NOW
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slide 4 -->
+            <div class="slide">
+                <div class="slide-content" style="background-image: url('hero section images/image4.png');">
+                    <div class="slide-overlay"></div>
+                    <div class="hero-logo-overlay">
+                        <img src="logo/logo.png" alt="Hunar Watermark" class="hero-logo-img">
+                    </div>
+                    <div class="hero-cta">
+                        <a href="#shop" class="shop-now-btn">
+                            SHOP NOW
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Slide 5 -->
+            <div class="slide">
+                <div class="slide-content" style="background-image: url('hero section images/image5.png');">
+                    <div class="slide-overlay"></div>
+                    <div class="hero-logo-overlay">
+                        <span class="hero-logo-text">HUNAR</span>
+                    </div>
+                    <div class="hero-cta">
+                        <a href="#shop" class="shop-now-btn">
+                            SHOP NOW
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 6 -->
+            <div class="slide">
+                <div class="slide-content" style="background-image: url('hero section images/image6.png');">
+                    <div class="slide-overlay"></div>
+                    <div class="hero-logo-overlay">
+                        <img src="logo/logo.png" alt="Hunar Watermark" class="hero-logo-img">
+                    </div>
+                    <div class="hero-cta">
+                        <a href="#shop" class="shop-now-btn">
+                            SHOP NOW
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Navigation Controls -->
+        <button class="hero-nav-btn prev-slide" aria-label="Previous Slide">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="19" y1="12" x2="5" y2="12"></line>
+                <polyline points="12 19 5 12 12 5"></polyline>
+            </svg>
+        </button>
+        <button class="hero-nav-btn next-slide" aria-label="Next Slide">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+        </button>
+        <div class="hero-dots"></div>
+        <button class="fullscreen-toggle" aria-label="Toggle Fullscreen">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"></path>
+            </svg>
+        </button>
+    </section>
+
+
+
+    <!-- FG Impact Section -->
+    <section class="fg-impact-section" id="impact">
+        <div class="container">
+            <h2 class="section-title-simple"><img src="logo/logo.png" alt="Hunar" class="section-logo-img"> IMPACT</h2>
+            <div class="impact-banner">
+                <div class="impact-image">
+                    <img src="HUNAR IMPACT/image1.png" alt="Our Impact" class="impact-img">
+                </div>
+                <div class="impact-content-overlay">
+                    <p class="impact-tagline">BRINGING JOY, TO ARTISANS AND CUSTOMERS ALIKE.</p>
+                    <div class="impact-stats-row">
+                        <div class="impact-stat">
+                            <div class="impact-stat-number">2000+</div>
+                            <div class="impact-stat-label">Women Employed</div>
+                        </div>
+                        <div class="impact-stat">
+                            <div class="impact-stat-number">3000+</div>
+                            <div class="impact-stat-label">Artisans Empowered</div>
+                        </div>
+                        <div class="impact-stat">
+                            <div class="impact-stat-number">200,000+</div>
+                            <div class="impact-stat-label">Happy Customers</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-showcase-section" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title-simple">CATEGORIES</h2>
+            </div>
+            <div class="categories-showcase-grid">
+                <div class="category-showcase-card large">
+                    <div class="category-showcase-image">
+                        <img src="Categories images/image1.png" alt="Kurtas" class="category-img">
+                    </div>
+                    <div class="category-showcase-overlay">
+                        <h3 class="category-showcase-title">KURTAS</h3>
+                    </div>
+                </div>
+                <div class="category-showcase-card large">
+                    <div class="category-showcase-image">
+                        <img src="Categories images/image2.png" alt="Tops" class="category-img">
+                    </div>
+                    <div class="category-showcase-overlay">
+                        <h3 class="category-showcase-title">TOPS</h3>
+                    </div>
+                </div>
+                <div class="category-showcase-card small">
+                    <div class="category-showcase-image">
+                        <img src="Categories images/image3.png" alt="Dresses" class="category-img">
+                    </div>
+                    <div class="category-showcase-overlay">
+                        <h3 class="category-showcase-title">DRESSES</h3>
+                    </div>
+                </div>
+                <div class="category-showcase-card small">
+                    <div class="category-showcase-image">
+                        <img src="Categories images/image4.png" alt="Accessories" class="category-img">
+                    </div>
+                    <div class="category-showcase-overlay">
+                        <h3 class="category-showcase-title">ACCESSORIES</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FG Crafts Section -->
+    <section class="fg-crafts-section" id="fg-crafts">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title-simple"><img src="logo/logo.png" alt="Hunar" class="section-logo-img"> CRAFTS</h2>
+            </div>
+            <div class="fg-crafts-grid">
+                <div class="fg-craft-card">
+                    <div class="fg-craft-image">
+                        <img src="HUNAR CRAFTS/image1.png" alt="Block Making" class="fg-craft-img">
+                    </div>
+                    <h3 class="fg-craft-title">BLOCK MAKING</h3>
+                </div>
+                <div class="fg-craft-card">
+                    <div class="fg-craft-image">
+                        <img src="HUNAR CRAFTS/image2.png" alt="Block Printing" class="fg-craft-img">
+                    </div>
+                    <h3 class="fg-craft-title">BLOCK PRINTING</h3>
+                </div>
+                <div class="fg-craft-card">
+                    <div class="fg-craft-image">
+                        <img src="HUNAR CRAFTS/image3.png" alt="Hand Embroidery" class="fg-craft-img">
+                    </div>
+                    <h3 class="fg-craft-title">HAND EMBROIDERY</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Crafts Section -->
+    <section class="crafts-section" id="crafts">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title-simple">OUR CRAFTS</h2>
+            </div>
+            <div class="crafts-grid">
+                <div class="craft-card">
+                    <div class="craft-image">
+                        <img src="Our Crafts/image1.png" alt="Block Printing" class="craft-img">
+                    </div>
+                    <div class="craft-info">
+                        <h3 class="craft-title">Block Printing</h3>
+                        <p class="craft-description">Hand-carved wooden blocks create intricate patterns</p>
+                    </div>
+                </div>
+                <div class="craft-card">
+                    <div class="craft-image">
+                        <img src="Our Crafts/image2.png" alt="Screen Printing" class="craft-img">
+                    </div>
+                    <div class="craft-info">
+                        <h3 class="craft-title">Screen Printing</h3>
+                        <p class="craft-description">Precision and detail in every design</p>
+                    </div>
+                </div>
+                <div class="craft-card">
+                    <div class="craft-image">
+                        <img src="Our Crafts/image3.png" alt="Hand Embroidery" class="craft-img">
+                    </div>
+                    <div class="craft-info">
+                        <h3 class="craft-title">Hand Embroidery</h3>
+                        <p class="craft-description">Delicate stitches, timeless beauty</p>
+                    </div>
+                </div>
+                <div class="craft-card">
+                    <div class="craft-image">
+                        <img src="Our Crafts/image4.png" alt="Digital Printing" class="craft-img">
+                    </div>
+                    <div class="craft-info">
+                        <h3 class="craft-title">Digital Printing</h3>
+                        <p class="craft-description">Modern technology meets traditional art</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="shop">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">FEATURED PRODUCTS</h2>
+                <p class="section-subtitle">Exquisite handcrafted garments and accessories</p>
+            </div>
+            
+            <!-- Products Filter & Layout Switcher Bar (Mobile-only) -->
+            <div class="products-filter-bar">
+                <button class="filter-bar-btn grid-toggle-btn" aria-label="Toggle Grid Columns">
+                    <!-- Default state: double column view active, so show single column list icon to switch -->
+                    <svg class="grid-icon-single" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="display: block;">
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                        <circle cx="4" cy="6" r="1" fill="currentColor"></circle>
+                        <circle cx="4" cy="12" r="1" fill="currentColor"></circle>
+                        <circle cx="4" cy="18" r="1" fill="currentColor"></circle>
+                    </svg>
+                    <!-- Alternate state: single column view active, so show double column grid icon to switch back -->
+                    <svg class="grid-icon-double" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="display: none;">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                    </svg>
+                </button>
+                <div class="filter-bar-text">Discover Products 4/4</div>
+                <button class="filter-bar-btn filter-trigger-btn" aria-label="Open Filters">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
+                    </svg>
+                </button>
+            </div>
+            
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-placeholder prod-1"></div>
+                        <button class="wishlist-btn" aria-label="Add to Wishlist">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Handwoven Cotton Kurta</h3>
+                        <div class="product-price">₹1,899</div>
+                        <button class="btn btn-secondary btn-small">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-placeholder prod-2"></div>
+                        <button class="wishlist-btn" aria-label="Add to Wishlist">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Indigo Block Print Top</h3>
+                        <div class="product-price">₹1,299</div>
+                        <button class="btn btn-secondary btn-small">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-placeholder prod-3"></div>
+                        <button class="wishlist-btn" aria-label="Add to Wishlist">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Embroidered Silk Dress</h3>
+                        <div class="product-price">₹3,499</div>
+                        <button class="btn btn-secondary btn-small">Add to Cart</button>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-placeholder prod-4"></div>
+                        <button class="wishlist-btn" aria-label="Add to Wishlist">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Handcrafted Brass Necklace</h3>
+                        <div class="product-price">₹899</div>
+                        <button class="btn btn-secondary btn-small">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2 class="newsletter-title">Stay Connected</h2>
+                <p class="newsletter-subtitle">Subscribe to receive updates on new arrivals and special offers</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" class="newsletter-input" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                            <path d="M2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                        </svg>
+                    </div>
+                    <div class="feature-content">
+                        <h3 class="feature-title">PREMIUM QUALITY</h3>
+                        <p class="feature-text">Finest materials</p>
+                    </div>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                        </svg>
+                    </div>
+                    <div class="feature-content">
+                        <h3 class="feature-title">SECURE PAYMENT</h3>
+                        <p class="feature-text">100% Protected</p>
+                    </div>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="1" y="3" width="15" height="13"></rect>
+                            <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+                            <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                            <circle cx="18.5" cy="18.5" r="2.5"></circle>
+                        </svg>
+                    </div>
+                    <div class="feature-content">
+                        <h3 class="feature-title">FREE SHIPPING</h3>
+                        <p class="feature-text">On orders above ₹999</p>
+                    </div>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polyline points="23 4 23 10 17 10"></polyline>
+                            <polyline points="1 20 1 14 7 14"></polyline>
+                            <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+                        </svg>
+                    </div>
+                    <div class="feature-content">
+                        <h3 class="feature-title">EASY RETURNS</h3>
+                        <p class="feature-text">Hassle free returns</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Brand Section -->
+                <div class="footer-brand">
+                    <div class="footer-logo-container">
+                        <a href="#" class="footer-logo-container-link">
+                            <img src="logo/logo.png" alt="Hunar Logo" class="footer-logo-img">
+                        </a>
+                    </div>
+                    <p class="footer-tagline">Crafting Excellence, Empowering Artisans</p>
+                    <p class="footer-description">We are dedicated to preserving traditional crafts while creating beautiful, sustainable products. Every piece tells a story of skilled artisans and timeless techniques.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Pinterest">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.477 2 2 6.477 2 12c0 4.237 2.636 7.855 6.356 9.312-.088-.791-.167-2.005.035-2.868.182-.78 1.172-4.97 1.172-4.97s-.299-.6-.299-1.486c0-1.39.806-2.428 1.81-2.428.852 0 1.264.64 1.264 1.408 0 .858-.545 2.14-.828 3.33-.236.995.5 1.807 1.48 1.807 1.778 0 3.144-1.874 3.144-4.58 0-2.393-1.72-4.068-4.177-4.068-2.845 0-4.515 2.135-4.515 4.34 0 .859.331 1.781.745 2.281a.3.3 0 01.069.288l-.278 1.133c-.044.183-.145.223-.335.134-1.249-.581-2.03-2.407-2.03-3.874 0-3.154 2.292-6.052 6.608-6.052 3.469 0 6.165 2.473 6.165 5.776 0 3.447-2.173 6.22-5.19 6.22-1.013 0-1.965-.525-2.291-1.148l-.623 2.378c-.226.869-.835 1.958-1.244 2.621.937.29 1.931.446 2.962.446 5.523 0 10-4.477 10-10S17.523 2 12 2z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Footer Links Grid -->
+                <div class="footer-links-grid">
+                    <!-- Shop Column -->
+                    <div class="footer-col">
+                        <h3 class="footer-title">Shop</h3>
+                        <ul class="footer-links">
+                            <li><a href="#new-arrivals">New Arrivals</a></li>
+                            <li><a href="#collections">Collections</a></li>
+                            <li><a href="#bestsellers">Bestsellers</a></li>
+                            <li><a href="#basics">Basics</a></li>
+                            <li><a href="#sale">Sale</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- About Column -->
+                    <div class="footer-col">
+                        <h3 class="footer-title">About</h3>
+                        <ul class="footer-links">
+                            <li><a href="#about">Our Story</a></li>
+                            <li><a href="#crafts">Our Crafts</a></li>
+                            <li><a href="#impact">Our Impact</a></li>
+                            <li><a href="#exhibitions">Exhibitions</a></li>
+                            <li><a href="#artisans">Meet Artisans</a></li>
+                            <li><a href="#sustainability">Sustainability</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Customer Care Column -->
+                    <div class="footer-col">
+                        <h3 class="footer-title">Customer Care</h3>
+                        <ul class="footer-links">
+                            <li><a href="#">Contact Us</a></li>
+                            <li><a href="#">Shipping & Delivery</a></li>
+                            <li><a href="#">Returns & Exchange</a></li>
+                            <li><a href="#">Size Guide</a></li>
+                            <li><a href="#">Track Order</a></li>
+                            <li><a href="#">FAQs</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Policies Column -->
+                    <div class="footer-col">
+                        <h3 class="footer-title">Policies</h3>
+                        <ul class="footer-links">
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                            <li><a href="#">Refund Policy</a></li>
+                            <li><a href="#">Cookie Policy</a></li>
+                            <li><a href="#">Disclaimer</a></li>
+                            <li><a href="#">Sitemap</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p class="footer-copyright">&copy; 2026 Hunar. All rights reserved. Crafted with passion.</p>
+                    <div class="footer-payment">
+                        <span class="payment-text">We Accept</span>
+                        <div class="payment-icons">
+                            <span class="payment-icon">💳</span>
+                            <span class="payment-icon">💰</span>
+                            <span class="payment-icon">📱</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Bottom Navigation Bar -->
+    <div class="mobile-bottom-nav">
+        <button class="mobile-bottom-nav-item search-btn" aria-label="Search">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.35-4.35"></path>
+            </svg>
+            <span>Search</span>
+        </button>
+        <a href="#sale" class="mobile-bottom-nav-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <line x1="19" y1="5" x2="5" y2="19"></line>
+                <circle cx="6.5" cy="6.5" r="2.5"></circle>
+                <circle cx="17.5" cy="17.5" r="2.5"></circle>
+            </svg>
+            <span>Sale</span>
+        </a>
+        <a href="#new-arrivals" class="mobile-bottom-nav-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+            <span>New Arrivals</span>
+        </a>
+        <a href="#exhibitions" class="mobile-bottom-nav-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+            <span>Exhibitions</span>
+        </a>
+        <button class="mobile-bottom-nav-item cart-btn" aria-label="Cart">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+            <span class="cart-count">0</span>
+            <span>Bag</span>
+        </button>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
